@@ -1,52 +1,54 @@
-# MiniLang Studio
+# 🚀 MiniLang Studio
 
-**An interactive mini-language compiler and visual programming environment.**
+### 💻 An Interactive Mini-Language Compiler & Visual Programming Environment
 
-MiniLang Studio is a browser-based compiler playground designed to demonstrate how programming languages work internally. It allows users to write code in a custom mini-language, analyze its syntax, visualize its Abstract Syntax Tree (AST), generate JavaScript, and execute valid programs through an interactive interface.
+MiniLang Studio is a browser-based compiler playground that demonstrates how programming languages work internally. Write code in a custom mini-language, analyze its syntax, explore its Abstract Syntax Tree (AST), generate JavaScript, and execute valid programs through an interactive interface.
 
-## Overview
+---
 
-MiniLang Studio provides a visual environment for exploring the compiler pipeline, from source code analysis to program execution.
+## 🌟 Overview
 
-It combines compiler fundamentals with an interactive development interface, making it easier to understand how source code is transformed and processed.
+MiniLang Studio provides an interactive environment for exploring the compiler pipeline, from source code analysis to program execution.
 
-## Features
+It combines fundamental compiler concepts with a modern development interface, making it easier to understand how source code is transformed and processed.
 
-- **Code Editor:** Write and edit MiniLang programs in an interactive code editor.
-- **Lexical Analysis:** Tokenizes source code into meaningful components.
-- **Syntax Analysis:** Parses tokens and validates program structure.
-- **AST Visualization:** Generates and visually represents the Abstract Syntax Tree.
-- **JavaScript Code Generation:** Converts valid MiniLang programs into JavaScript.
-- **Program Execution:** Executes compiled programs and displays their output.
-- **Syntax Diagnostics:** Identifies syntax errors and provides error information.
-- **Token Inspector:** Explore the tokens generated during lexical analysis.
-- **Execution Trace:** Follow the program's execution process.
-- **Interactive Interface:** Explore different stages of the compiler through a unified dashboard.
+## ✨ Features
 
-## Compiler Pipeline
+- **Interactive Code Editor** – Write and edit MiniLang programs.
+- **Lexical Analysis** – Convert source code into meaningful tokens.
+- **Syntax Analysis** – Validate program structure through parsing.
+- **AST Visualization** – Generate and visually explore the Abstract Syntax Tree.
+- **JavaScript Code Generation** – Transform valid MiniLang programs into JavaScript.
+- **Program Execution** – Execute compiled programs and view their output.
+- **Syntax Diagnostics** – Detect syntax errors and display useful error information.
+- **Token Inspector** – Explore tokens generated during lexical analysis.
+- **Execution Trace** – Follow the program's execution process.
+- **Interactive Dashboard** – Explore compiler stages through a unified interface.
+
+## 🔄 Compiler Pipeline
 
 MiniLang Studio follows a simplified compiler workflow:
 
-1. **Source Code:** The user writes a program in MiniLang.
-2. **Lexical Analysis:** The lexer converts source code into tokens.
-3. **Syntax Analysis:** The parser checks the token sequence and constructs an AST.
-4. **AST Generation:** The program structure is represented as an Abstract Syntax Tree.
-5. **Code Generation:** The AST is converted into JavaScript.
-6. **Execution:** Valid generated programs are executed and their output is displayed.
+1. 📝 **Source Code** – Write a program using MiniLang.
+2. 🔤 **Lexical Analysis** – Convert source code into tokens.
+3. 🔍 **Syntax Analysis** – Parse tokens and validate program structure.
+4. 🌳 **AST Generation** – Build an Abstract Syntax Tree representing the program.
+5. ⚙️ **Code Generation** – Convert the AST into JavaScript.
+6. ▶️ **Execution** – Execute valid generated programs and display the output.
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| React | User interface development |
-| TypeScript | Application logic and type safety |
-| Vite | Development server and build tool |
-| Monaco Editor | Interactive code editing |
-| React Flow | AST visualization |
-| Lucide React | Interface icons |
-| CSS | Styling and layout |
+| ⚛️ React | User interface development |
+| 🔷 TypeScript | Application logic and type safety |
+| ⚡ Vite | Development server and build tool |
+| 💻 Monaco Editor | Interactive code editing |
+| 🌳 React Flow | AST visualization |
+| 🎯 Lucide React | Interface icons |
+| 🎨 CSS | Styling and layout |
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 MiniLang-Studio/
@@ -70,67 +72,73 @@ MiniLang-Studio/
 └── vite.config.ts
 ```
 
-## Installation and Setup
+## ⚙️ Installation & Setup
 
 Follow these steps to run MiniLang Studio locally.
 
-### 1. Clone the repository
+### 1️⃣ Clone the repository
 
 ```bash
 git clone https://github.com/Vero1410/MiniLang-Studio.git
 ```
 
-### 2. Navigate to the project directory
+### 2️⃣ Navigate to the project directory
 
 ```bash
 cd MiniLang-Studio
 ```
 
-### 3. Install dependencies
+### 3️⃣ Install dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+### 4️⃣ Start the development server
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in your browser
+### 5️⃣ Open in your browser 🌐
 
-Open the local URL displayed in your terminal, usually:
+Visit the local URL displayed in your terminal, usually:
 
 ```text
 http://localhost:5173/
 ```
 
-## Learning Objectives
+## 🎓 Learning Objectives
 
-This project explores fundamental concepts of compiler design and programming language implementation, including:
+This project explores fundamental concepts of compiler design and programming language implementation:
 
-- Lexical analysis and tokenization
-- Recursive-descent parsing
+- Lexical Analysis and Tokenization
+- Recursive-Descent Parsing
 - Abstract Syntax Trees
-- Syntax validation and diagnostics
-- Code generation
-- Program execution
+- Syntax Validation and Diagnostics
+- Code Generation
+- Program Execution
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
-- Expand the MiniLang syntax and supported language constructs.
+- Expand MiniLang syntax and supported language constructs.
 - Improve error recovery and diagnostic messages.
-- Add more execution and debugging tools.
+- Add advanced execution and debugging tools.
 - Extend AST visualization and interaction.
 - Introduce additional compiler optimization techniques.
 
-## Author
+## 👩‍💻 Author
 
 **Veronika S.**
 
-GitHub: [@Vero1410](https://github.com/Vero1410)
+🔗 GitHub: [@Vero1410](https://github.com/Vero1410)
 
 ---
 
-*MiniLang Studio — Explore code. Understand compilers. Visualize execution.*
+<div align="center">
+
+
+
+⭐ If you find this project interesting, consider giving it a star!
+
+</div>
